@@ -70,6 +70,13 @@ type Named = {
  * Husqvarna from BMW in 2013, and the 701 has been the LC4 in Swedish colours
  * ever since, so anything true of one platform quirk is true of all six here.
  */
+/** The carburetted 625 that the 690 replaced, in its two road-legal bodies. */
+const LC4_640 = [
+  "The 625 cc LC4 is the carburetted generation: a Mikuni BST 40, five speeds and a kickstart-era service schedule of 5,000 km, where the 690 that replaced it runs injection, six speeds and 15,000 km.",
+  "Both bikes are the same motorcycle below the bodywork, down to the 1,510 mm wheelbase and the 300 and 335 mm of travel. The Adventure adds the twin tanks, the fairing, a 48 mm fork and a second front disc; the Enduro leaves all four off.",
+  "KTM never sold either in the United States, so the parts and the knowledge sit in Europe, and a neglected one is a project rather than a bargain.",
+] as const;
+
 const LC4_690 = [
   "KTM's parent bought Husqvarna from BMW in 2013 and GASGAS in 2019, which is why the 690, the 701 and the ES 700 are the same motorcycle in three sets of plastics.",
   "The tank is the clever part: a polymer moulding sitting low and behind the rider, under the seat rather than over the engine, which doubles as a load-bearing section of the rear subframe. It puts the fuel mass where it helps and deletes a chunk of steel tubing at the same time.",
@@ -1847,6 +1854,83 @@ const catalogue: Named[] = [
     platform: EXC_F,
   },
   {
+    // Bikez's 2006 pages for both: 5,000 km service converts to 3,106 miles.
+    // The Enduro page carries no power or torque, so both take the Adventure's
+    // 53.6 hp and 55 Nm, which is the same 625 engine at the same revs.
+    make: "KTM",
+    model: "640 Adventure",
+    year: "2006",
+    spec: {
+      serviceInterval: "3,106 mi",
+      dryWeight: "158 kg",
+      wetWeight: "~177 kg",
+      tank: "25.5 L",
+      gears: "5",
+      seatHeight: "945 mm",
+      clearance: "315 mm",
+      engine: "625 cc",
+      power: "53.6 hp",
+      torque: "55 Nm",
+      price: "~£3,000\u20134,500 used",
+    },
+    n: {
+      wetKg: 177,
+      dryKg: 158,
+      tankL: 25.5,
+      seatMm: 945,
+      clearanceMm: 315,
+      cc: 625,
+      hp: 53.6,
+      nm: 55,
+      priceFrom: 3000,
+      serviceMi: 3106,
+    },
+    condition: "used",
+    ink: "#FF7A1A",
+    inkAlt: "#FFFFFF",
+    note: "Three and a half kilos lighter than the 690 Rally that took over its job twenty years later, with five and a half more litres and twenty-five horsepower less. Twenty-five and a half litres across two tanks, a 945 mm seat and 315 mm of clearance, serviced every 3,106 miles.",
+    story:
+      "The bike that built KTM's reputation for selling road-legal Dakar machinery: a 625 cc carburetted LC4 in a chassis with 300 mm of travel at the front and 335 at the rear, twin tanks either side of the fairing, and a double front disc that the Enduro does without. Five speeds, no balancer shaft worth the name, and a 5,000 km service schedule, so it asks more of an owner than anything current here. Prices are a guide from a handful of 2024 to 2026 UK sales rather than a settled market: these come up rarely and condition decides everything.",
+    platform: LC4_640,
+  },
+  {
+    make: "KTM",
+    model: "640 Enduro",
+    year: "2006",
+    spec: {
+      serviceInterval: "3,106 mi",
+      dryWeight: "148 kg",
+      wetWeight: "~156 kg",
+      tank: "11.2 L",
+      gears: "5",
+      seatHeight: "910 mm",
+      clearance: "300 mm",
+      engine: "625 cc",
+      power: "53.6 hp",
+      torque: "55 Nm",
+      price: "~£2,800\u20134,000 used",
+    },
+    n: {
+      wetKg: 156,
+      dryKg: 148,
+      tankL: 11.2,
+      seatMm: 910,
+      clearanceMm: 300,
+      cc: 625,
+      hp: 53.6,
+      nm: 55,
+      priceFrom: 2800,
+      serviceMi: 3106,
+    },
+    condition: "used",
+    ink: "#FF7A1A",
+    inkAlt: "#FFFFFF",
+    note: "The Adventure stripped of its fairing and all but 11.2 litres of its fuel, which is a smaller tank than anything else here over 600 cc. Ten kilos and 35 mm of seat come off with it, and the front brake drops to a single disc.",
+    story:
+      "Same 625 cc LC4, same 300 and 335 mm of travel, same five speeds, in the bodywork KTM sold to people who wanted the engine without the tanks. A 43 mm fork rather than the Adventure's 48, one front disc rather than two, and a tank that will not see 150 miles. Rarer in Britain than the Adventure and harder to price: the figure here comes from a thin set of listings, so treat it as a starting point.",
+    platform: LC4_640,
+  },
+  {
     make: "KTM",
     model: "690 Enduro R",
     year: "2014",
@@ -2739,6 +2823,8 @@ const TRAVEL: Record<string, string> = {
   "ktm-450-exc-f-2024": "300 / 310 mm",
   "ktm-450-rally-replica-2027": "304 / 280 mm",
   "ktm-500-exc-f-2024": "300 / 310 mm",
+  "ktm-640-adventure-2006": "300 / 335 mm",
+  "ktm-640-enduro-2006": "300 / 335 mm",
   "ktm-690-enduro-r-2014": "250 / 250 mm",
   "ktm-690-enduro-r-2019": "250 / 250 mm",
   "ktm-690-enduro-r-2021": "250 / 250 mm",

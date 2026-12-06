@@ -40,6 +40,10 @@ const MPG_US: Record<string, number> = {
   "ducati-desmo450-eds-2027": 38,
   // UK road tests: 52-53 imperial, so ~44 US
   "ccm-gp450-2014": 44,
+  // no owner sample; carburetted road tune of the LC4, between the injected
+  // 690s at 51 and the race-tuned Factory Replica at 40
+  "ktm-640-adventure-2006": 45,
+  "ktm-640-enduro-2006": 45,
   // Fuelly by year, 47.7 to 55. Same LC4 single as the 701.
   "ktm-690-enduro-r-2014": 51,
   "ktm-690-enduro-r-2019": 51,
@@ -150,6 +154,7 @@ const WIND: Record<string, number> = {
   "kawasaki-klx250-2009": 1,
   "ktm-125-enduro-r-2026": 1,
   "ktm-390-enduro-r-2025": 1,
+  "ktm-640-enduro-2006": 1,
   "ktm-690-enduro-r-2014": 1,
   "ktm-690-enduro-r-2019": 1,
   "ktm-690-enduro-r-2021": 1,
@@ -167,6 +172,7 @@ const WIND: Record<string, number> = {
   "ktm-890-adventure-r-rally-2024": 2,
   "kove-450-rally-2023": 2,
   "fb-mondial-mud-452-2025": 2,
+  "ktm-640-adventure-2006": 2,
   "ktm-690-rally-factory-replica-2007": 2,
   "rieju-aventura-rally-307-2025": 2,
   "royal-enfield-himalayan-450-2024": 2,
