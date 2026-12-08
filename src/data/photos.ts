@@ -312,6 +312,18 @@ export const photos: Record<string, PhotoSet> = {
     credit: "CCM Motorcycles",
     source: "https://www.motorcyclespecs.co.za/model/ccm/CCM%20GP450%20Adventure.htm",
   },
+  "ktm-640-adventure-2006": {
+    views: [{ side: "right", src: "/bikes/ktm-640-adventure-2006/right.webp" }],
+    credit: "KTM Sportmotorcycle",
+    source: "https://moto-data.net/ktm/640-lc4-adventure-2006-2007",
+    note: "KTM's own press photograph of the 2006 bike.",
+  },
+  "ktm-640-enduro-2006": {
+    views: [{ side: "right", src: "/bikes/ktm-640-enduro-2006/right.webp" }],
+    credit: "Landirenzo-7er, CC BY-SA 4.0",
+    source: "https://commons.wikimedia.org/wiki/File:KTM_LC4_640_.jpg",
+    note: "No KTM studio shot of the Enduro surfaced, so this is a privately owned 2003 bike, three years older than the row but mechanically the same, with an aftermarket exhaust and sponsor decals it did not leave the factory with.",
+  },
   "ktm-690-enduro-r-2014": {
     views: [{ side: "right", src: "/bikes/ktm-690-enduro-r-2014/right.webp" }],
     credit: "KTM Sportmotorcycle",
