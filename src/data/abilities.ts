@@ -41,8 +41,9 @@ const MPG_US: Record<string, number> = {
   // UK road tests: 52-53 imperial, so ~44 US
   "ccm-gp450-2014": 44,
   // no owner sample; carburetted road tune of the LC4, between the injected
-  // 690s at 51 and the race-tuned Factory Replica at 40
-  "ktm-640-adventure-2006": 45,
+  // 690s at 51 and the race-tuned Factory Replica at 40. The Adventure is scored
+  // lower for the fairing it pushes and the softer tune it is quoted at.
+  "ktm-640-adventure-2006": 42,
   "ktm-640-enduro-2006": 45,
   // Fuelly by year, 47.7 to 55. Same LC4 single as the 701.
   "ktm-690-enduro-r-2014": 51,
