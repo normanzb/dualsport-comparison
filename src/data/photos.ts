@@ -320,9 +320,9 @@ export const photos: Record<string, PhotoSet> = {
   },
   "ktm-640-enduro-2006": {
     views: [{ side: "right", src: "/bikes/ktm-640-enduro-2006/right.webp" }],
-    credit: "Landirenzo-7er, CC BY-SA 4.0",
-    source: "https://commons.wikimedia.org/wiki/File:KTM_LC4_640_.jpg",
-    note: "No KTM studio shot of the Enduro surfaced, so this is a privately owned 2003 bike, three years older than the row but mechanically the same, with an aftermarket exhaust and sponsor decals it did not leave the factory with.",
+    credit: "KTM Sportmotorcycle",
+    source: "https://moto-data.net/ktm/640-lc4-enduro-2005-2007",
+    note: "The largest copy of this press photograph online is 708 px wide, so it upscales more than the rest of the set.",
   },
   "ktm-690-enduro-r-2014": {
     views: [{ side: "right", src: "/bikes/ktm-690-enduro-r-2014/right.webp" }],
