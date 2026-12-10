@@ -208,6 +208,18 @@ export const photos: Record<string, PhotoSet> = {
     source: "https://www.bendakeeway.com/",
     note: "Shot on Benda's EICMA stand rather than in a studio, so the bike sits in a bolted wheel chock and the source is smaller than the rest of the set.",
   },
+  "bmw-f450gs-2026": {
+    views: [{ side: "right", src: "/bikes/bmw-f450gs-2026/right.webp" }],
+    credit: "BMW Motorrad",
+    source: "https://moto-data.net/bmw/f-450gs-2026",
+    note: "A press bike in GS Trophy paint, so it wears the optional cross-spoked wheels, knobbly tyres and an Akrapovič silencer. The bike in the table is the standard one, on cast wheels and road rubber.",
+  },
+  "bmw-g310gs-2021": {
+    views: [{ side: "right", src: "/bikes/bmw-g310gs-2021/right.webp" }],
+    credit: "BMW Motorrad",
+    source: "https://moto-data.net/bmw/g-310gs-2021",
+    note: "The 2021 facelift in Rallye paint, with the luggage rack fitted.",
+  },
   "bmw-f650gs-dakar-2000": {
     views: [{ side: "left", src: "/bikes/bmw-f650gs-dakar-2000/left.webp" }],
     credit: "BMW Motorrad",

@@ -103,6 +103,11 @@ const MPG_US: Record<string, number> = {
   "moto-morini-alltrhike-450-2026": 48,
   // 600 single, no owner sample; scored between the 450s and the 690
   "ajp-pr7-2017": 55,
+  // BMW quote 3.8 l/100 km on the WMTC cycle, which is 62; discounted the way
+  // the 390 Adventure R's claim is, though this one runs road tyres
+  "bmw-f450gs-2026": 55,
+  // BMW quote 3.33 l/100 km, and a mild 313 single gets close to its claim
+  "bmw-g310gs-2021": 68,
   // 1170 air-cooled boxer, and it drinks like one
   "bmw-hp2-enduro-2005": 45,
   "yamaha-tenere-700-2025": 55,
@@ -166,6 +171,8 @@ const WIND: Record<string, number> = {
   "aprilia-tuareg-660-2022": 2,
   // 2: a rally tower or half fairing, narrow
   "ajp-pr7-2017": 2,
+  "bmw-f450gs-2026": 2,
+  "bmw-g310gs-2021": 2,
   "ccm-gp450-2014": 2,
   "honda-crf300-rally-2021": 2,
   "ktm-890-adventure-r-2023": 2,
